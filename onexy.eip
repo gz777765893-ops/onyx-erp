@@ -1,0 +1,12 @@
+# 1. أنشئ مستودع جديد على GitHub (اسمه: onyx-erp)
+
+# 2. في جهازك، نفّذ:
+cd onyx-erp
+git init
+git add .
+git commit -m "Onyx ERP v1.0 - Ready for Render"
+
+# 3. اربط بالمستودع
+git remote add origin https://github.com/YOUR-USERNAME/onyx-erp.git
+git branch -M main
+git push -u origin main
